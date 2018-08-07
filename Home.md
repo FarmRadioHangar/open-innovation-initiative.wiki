@@ -15,7 +15,7 @@ OIIs are developed under the loose supervision of the Hangar team. People who co
 
 ## What can become an OII?
 
-OIIs should work towards the goals of FRI; as well as some broader, long-term digital development goals shared by organizations in the ICT4D community, namely to:
+OIIs should work towards the goals of FRI and align with some broader, long-term digital development goals shared by organizations in the ICT4D community, namely to:
 * Bridge the digital divide (the disparity between technological "have" and "have not" geographic locations or demographic groups); and 
 * Aid economic development by ensuring equitable access to communications technologies.
 
