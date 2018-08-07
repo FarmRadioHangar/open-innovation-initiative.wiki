@@ -7,7 +7,7 @@ An _Open Innovation Initiative_ (OII) is a self-organized and collaborative vent
 * inclusive innovation, and 
 * openness.
 
-As a concept, the OII is also an attempt to answer the question "What is the long-term sustainability plan for innovations coming out of the Hangar?"
+As a concept, the OII is also an attempt to answer the question _"What is the long-term sustainability plan for innovations coming out of the Hangar?"_
 
 ## Who is creating an OII?
 
