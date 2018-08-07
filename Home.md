@@ -35,5 +35,5 @@ yes,...
 
 ## What is the meaning of *openness* here?
 To be more open in this context means:
-* To practice co-creation and involve the community in the design and production stages of the solution.
+* To practice co-creation and involve the greater community in the design and production stages of the solution.
 * To aim for a high degree of collective ownership.
