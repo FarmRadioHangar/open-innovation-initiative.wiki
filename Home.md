@@ -9,13 +9,15 @@ An Open Innovation Initiative is a self-organized and collaborative venture into
 
 ## Who is creating an OII?
 
-People who contribute to an OII may be FRI employees, Hangar team members, or anyone willing to contribute. Companies and other organizations are welcome and encouraged to join.
+People who contribute to an OII may be FRI employees, Hangar team members, or anyone interested and willing to contribute (on voluntary basis). Companies and other organizations are welcome and encouraged to participate.
 
 ## What can become an OII?
 
-OIIs should work towards the goals of FRI. 
+OIIs should work towards the goals of FRI and broader, long-term digital development goals shared by organizations in the ICT4D community, namely to:
+* Bridge the digital divide (the disparity between technological "have" and "have not" geographic locations or demographic groups); and 
+* Aid economic development by ensuring equitable access to up-to-date communications technologies.
 
-## What is role of Uliza in this?
+## What is the role of Uliza in this?
 
 Uliza is FRI's suite of interactive radio *services*. A successful OII can eventually serve as one of the technologies that *implement* the Uliza services. 
 
