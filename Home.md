@@ -22,7 +22,7 @@ OIIs should work towards the goals of FRI and align with some broader, long-term
 A good OII is one that leads to digital tools and services that:
 * Are affordable;
 * Meet high standards of quality;
-* Maintain low barriers to access; and finally
+* Maintain low barriers to access; and
 * Reach and address the needs of a large number of people.
 
 ## What is the role of Uliza in this?
