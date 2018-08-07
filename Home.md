@@ -27,7 +27,7 @@ A good OII is one that leads to digital tools and services that:
 
 ## What is the role of Uliza in this?
 
-Uliza is FRI's suite of interactive radio *services*. These services are not tied to any specific implementation, and an OII may fill the gap where a suitable solution does not already exist. A successful OII can thus eventually serve as one of the technologies that *implement* an Uliza service. 
+Uliza is FRI's suite of interactive radio *services*. These services are not tied to any specific implementation, and an OII may fill the gap where a suitable technology solution does not already exist. A successful OII can thus eventually serve as one of the technologies that *implement* an Uliza service. 
 
 ## Is there an example of an OII?
 
