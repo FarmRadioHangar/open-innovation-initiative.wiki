@@ -11,7 +11,7 @@ As a concept, the OII is also an attempt to answer the question _"What is the lo
 
 ## Who is creating an OII?
 
-OIIs are developed under the loose supervision of the Hangar team. People who contribute to an OII may be FRI employees, members of the Hangar team, or anyone interested and willing to contribute (on voluntary basis). Companies and other organizations, who share the interests of the project, are welcome and encouraged to participate.
+OIIs are developed under the loose supervision of the Hangar team. People who contribute to an OII may be FRI employees, members of the Hangar team, or anyone interested and willing to contribute (on a voluntary basis). Companies and other organizations, who share the interests of the project, are welcome and encouraged to participate.
 
 ## What can become an OII?
 
