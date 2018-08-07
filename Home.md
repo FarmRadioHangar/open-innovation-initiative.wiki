@@ -1,8 +1,8 @@
 # Seldom Asked Questions
 
-## What is Open Innovation Initiative (OII)?
+## What is Open Innovation Initiative?
 
-An Open Innovation Initiative is a self-organized and collaborative venture into building some technology solution under the supervision of FRI's Hangar team. An OII is not directly tied to any FRI project and therefore developed (primarily) outside the realm of regular FRI activities. OIIs are based on two key concepts -- namely those of: 
+An _Open Innovation Initiative_ (OII) is a self-organized and collaborative venture into building some technology solution under the supervision of FRI's Hangar team. An OII is not directly tied to any FRI project and therefore developed (primarily) outside the realm of regular FRI activities. OIIs are based on two key concepts -- namely those of: 
 
 * inclusive innovation, and 
 * openness.
