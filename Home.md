@@ -32,8 +32,8 @@ Uliza is FRI's suite of interactive radio *services*. The Uliza services are not
 ## Is there an example of an OII?
 
 Yes. I have started:
-* The [Open Survey Engine](https://github.com/FarmRadioHangar/open-survey-engine) project. Join me and the rest of the Hangar team in creating a modular and open architecture for interactive radio campaigns. The Open Survey Engine could one day power the Uliza Polls. See this campaign [web page](https://farmradiohangar.github.io/open-survey-engine/).
-* [Living Dashboards](https://github.com/FarmRadioHangar/living-dashboards) may become useful for real-time visualization of campaign results. 
+1. The [Open Survey Engine](https://github.com/FarmRadioHangar/open-survey-engine) project. Join me and the rest of the Hangar team in creating a modular and open architecture for interactive radio campaigns. The Open Survey Engine could one day power the Uliza Polls. See this campaign [web page](https://farmradiohangar.github.io/open-survey-engine/).
+2. [Living Dashboards](https://github.com/FarmRadioHangar/living-dashboards) may become useful for real-time visualization of campaign results. 
 
 ## What is the meaning of *openness* here?
 To be more open in this context means:
