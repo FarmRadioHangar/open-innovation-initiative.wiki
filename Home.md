@@ -9,6 +9,11 @@ An _Open Innovation Initiative_ (OII) is a self-organized and collaborative ende
 
 As a concept, the OII is also an attempt to answer the question _"What is the long-term sustainability plan for innovations coming out of the Hangar?"_
 
+## What is the meaning of *openness* here?
+To be more open in this context means:
+* To practice co-creation and involve the wider community in the design and production stages of the solution.
+* To aim for a high degree of collective ownership.
+
 ## Who is creating an OII?
 
 OIIs are developed under the loose supervision of the Hangar team. People who contribute to an OII may be FRI employees, volunteers, members of the Hangar team, or anyone interested and willing to contribute (on a voluntary basis). Companies and other organizations who could benefit from, and share the interests of the project are encouraged to participate.
@@ -34,8 +39,3 @@ Uliza is FRI's suite of interactive radio *services*. The Uliza services are not
 Yes. I have started:
 1. The [Open Survey Engine](https://github.com/FarmRadioHangar/open-survey-engine) project. Join me and the rest of the Hangar team in creating a modular and open architecture for interactive radio campaigns. The Open Survey Engine could one day power the Uliza Polls. See [this](https://farmradiohangar.github.io/open-survey-engine/) campaign web page.
 2. These [Living Dashboards](https://github.com/FarmRadioHangar/living-dashboards) may become useful for real-time visualization of campaign results. 
-
-## What is the meaning of *openness* here?
-To be more open in this context means:
-* To practice co-creation and involve the wider community in the design and production stages of the solution.
-* To aim for a high degree of collective ownership.
